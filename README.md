@@ -78,25 +78,25 @@ public repos   10 (forks excluded)
 member since   2019 (6 years)
 
 marc@bnu:~$ gh-stats --commits --group-by=daypart
-🌞 Morning                29 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
-🌆 Daytime                152 commits         ██████░░░░░░░░░░░░░░░░░░░   25.42 % 
-🌃 Evening                256 commits         ███████████░░░░░░░░░░░░░░   42.81 % 
-🌙 Night                  161 commits         ███████░░░░░░░░░░░░░░░░░░   26.92 % 
+🌞 Morning                29 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
+🌆 Daytime                151 commits         ██████░░░░░░░░░░░░░░░░░░░   25.29 % 
+🌃 Evening                255 commits         ███████████░░░░░░░░░░░░░░   42.71 % 
+🌙 Night                  162 commits         ███████░░░░░░░░░░░░░░░░░░   27.14 % 
 
 marc@bnu:~$ gh-stats --commits --group-by=weekday
-Monday                   118 commits         █████░░░░░░░░░░░░░░░░░░░░   19.73 % 
-Tuesday                  113 commits         █████░░░░░░░░░░░░░░░░░░░░   18.90 % 
-Wednesday                88 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
-Thursday                 112 commits         █████░░░░░░░░░░░░░░░░░░░░   18.73 % 
-Friday                   78 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
-Saturday                 43 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
-Sunday                   46 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+Monday                   118 commits         █████░░░░░░░░░░░░░░░░░░░░   19.77 % 
+Tuesday                  113 commits         █████░░░░░░░░░░░░░░░░░░░░   18.93 % 
+Wednesday                88 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
+Thursday                 112 commits         █████░░░░░░░░░░░░░░░░░░░░   18.76 % 
+Friday                   78 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
+Saturday                 43 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.20 % 
+Sunday                   45 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
 
 marc@bnu:~$ cloc --no-web --no-notebooks ~/src
-Python                   65,696 lines        █████████████████░░░░░░░░   67.66 % 
-Fortran                  20,368 lines        █████░░░░░░░░░░░░░░░░░░░░   20.98 % 
-Emacs Lisp               6,157 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
-Shell                    1,930 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
+Python                   65,928 lines        █████████████████░░░░░░░░   67.74 % 
+Fortran                  20,368 lines        █████░░░░░░░░░░░░░░░░░░░░   20.93 % 
+Emacs Lisp               6,157 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
+Shell                    1,930 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
 CMake                    1,246 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
 Lua                      575 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 Objective-C              572 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
@@ -105,7 +105,7 @@ make                     84 lines            ░░░░░░░░░░░�
 DOS Batch                26 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 marc@bnu:~$ date -u
-Sat Dec 05 18:29:31 UTC 2026
+Sun Dec 06 18:30:22 UTC 2026
 ```
 
 <!--END_SECTION:waka-->
