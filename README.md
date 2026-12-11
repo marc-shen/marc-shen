@@ -72,40 +72,40 @@ drwxr-xr-x  web/         marc-shen.github.io/  # songyushen.com, Jekyll
 
 ```console
 marc@bnu:~$ gh-stats --summary
-storage        929.7 MB
-contributions  364 in 2026
+storage        930.0 MB
+contributions  369 in 2026
 public repos   10 (forks excluded)
 member since   2019 (6 years)
 
 marc@bnu:~$ gh-stats --commits --group-by=daypart
-🌞 Morning                31 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
-🌆 Daytime                153 commits         ██████░░░░░░░░░░░░░░░░░░░   25.50 % 
-🌃 Evening                257 commits         ███████████░░░░░░░░░░░░░░   42.83 % 
-🌙 Night                  159 commits         ███████░░░░░░░░░░░░░░░░░░   26.50 % 
+🌞 Morning                31 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
+🌆 Daytime                153 commits         ██████░░░░░░░░░░░░░░░░░░░   25.54 % 
+🌃 Evening                249 commits         ██████████░░░░░░░░░░░░░░░   41.57 % 
+🌙 Night                  166 commits         ███████░░░░░░░░░░░░░░░░░░   27.71 % 
 
 marc@bnu:~$ gh-stats --commits --group-by=weekday
-Monday                   116 commits         █████░░░░░░░░░░░░░░░░░░░░   19.33 % 
-Tuesday                  118 commits         █████░░░░░░░░░░░░░░░░░░░░   19.67 % 
-Wednesday                88 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
-Thursday                 116 commits         █████░░░░░░░░░░░░░░░░░░░░   19.33 % 
-Friday                   76 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
-Saturday                 43 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
-Sunday                   43 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
+Monday                   114 commits         █████░░░░░░░░░░░░░░░░░░░░   19.03 % 
+Tuesday                  116 commits         █████░░░░░░░░░░░░░░░░░░░░   19.37 % 
+Wednesday                88 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
+Thursday                 115 commits         █████░░░░░░░░░░░░░░░░░░░░   19.20 % 
+Friday                   78 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.02 % 
+Saturday                 46 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.68 % 
+Sunday                   42 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.01 % 
 
 marc@bnu:~$ cloc --no-web --no-notebooks ~/src
-Python                   66,285 lines        █████████████████░░░░░░░░   67.61 % 
-Fortran                  20,368 lines        █████░░░░░░░░░░░░░░░░░░░░   20.78 % 
-Emacs Lisp               6,511 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
-Shell                    1,930 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
-CMake                    1,246 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
-Lua                      575 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
-Objective-C              572 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
-MATLAB                   437 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
-make                     84 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+Python                   68,172 lines        █████████████████░░░░░░░░   68.23 % 
+Fortran                  20,368 lines        █████░░░░░░░░░░░░░░░░░░░░   20.38 % 
+Emacs Lisp               6,511 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
+Shell                    1,930 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
+CMake                    1,246 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+Lua                      575 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
+Objective-C              572 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+MATLAB                   437 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
+make                     84 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 DOS Batch                26 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 marc@bnu:~$ date -u
-Thu Dec 10 18:37:31 UTC 2026
+Fri Dec 11 18:35:56 UTC 2026
 ```
 
 <!--END_SECTION:waka-->
