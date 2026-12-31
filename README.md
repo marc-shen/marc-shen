@@ -72,10 +72,10 @@ drwxr-xr-x  web/         marc-shen.github.io/  # songyushen.com, Jekyll
 
 ```console
 marc@bnu:~$ gh-stats --summary
-storage        930.8 MB
-contributions  425 in 2026
+storage        930.9 MB
+contributions  425 in 2027
 public repos   10 (forks excluded)
-member since   2019 (6 years)
+member since   2019 (7 years)
 
 marc@bnu:~$ gh-stats --commits --group-by=daypart
 🌞 Morning                30 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
@@ -93,19 +93,19 @@ Saturday                 41 commits          ██░░░░░░░░░�
 Sunday                   26 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
 
 marc@bnu:~$ cloc --no-web --no-notebooks ~/src
-Python                   73,152 lines        █████████████████░░░░░░░░   68.25 % 
-Fortran                  20,368 lines        █████░░░░░░░░░░░░░░░░░░░░   19.00 % 
-Emacs Lisp               6,520 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
-Objective-C              2,841 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
-Shell                    1,935 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
-CMake                    1,246 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
-Lua                      575 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
-MATLAB                   437 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
-make                     84 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
-DOS Batch                26 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+Python                   73,384 lines        █████████████████░░░░░░░░   67.77 % 
+Fortran                  20,368 lines        █████░░░░░░░░░░░░░░░░░░░░   18.81 % 
+Emacs Lisp               6,520 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
+Objective-C              2,841 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
+Shell                    1,948 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+CMake                    1,246 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+C#                       678 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+Lua                      575 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+MATLAB                   437 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
+PowerShell               291 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
 
 marc@bnu:~$ date -u
-Wed Dec 30 23:19:29 UTC 2026
+Thu Dec 31 18:30:52 UTC 2026
 ```
 
 <!--END_SECTION:waka-->
